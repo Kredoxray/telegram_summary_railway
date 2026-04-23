@@ -1,0 +1,111 @@
+{
+  "telegram_channels": [
+    {
+      "handle": "@rzdpartner",
+      "name": "РЖД-Партнёр",
+      "tags": ["general", "regulation", "tariffs"],
+      "active": true,
+      "priority": "high"
+    },
+    {
+      "handle": "@gruzpanorama",
+      "name": "Грузовая панорама",
+      "tags": ["general", "wagons"],
+      "active": true,
+      "priority": "medium"
+    },
+    {
+      "handle": "@rzd_official",
+      "name": "РЖД официальный",
+      "tags": ["general", "network"],
+      "active": true,
+      "priority": "high"
+    },
+    {
+      "handle": "@transportrussia",
+      "name": "Транспорт России",
+      "tags": ["general"],
+      "active": true,
+      "priority": "medium"
+    },
+    {
+      "handle": "@infoline_cargo",
+      "name": "ИНФОЛайн грузовые",
+      "tags": ["wagons", "leasing"],
+      "active": true,
+      "priority": "medium"
+    },
+    {
+      "handle": "@portnews_ru",
+      "name": "ПортНьюс",
+      "tags": ["ports", "stevedore", "shipping"],
+      "active": true,
+      "priority": "medium"
+    },
+    {
+      "handle": "@freightnews",
+      "name": "Фрахт и логистика",
+      "tags": ["shipping", "freight"],
+      "active": true,
+      "priority": "medium"
+    }
+  ],
+  "websites": [
+    {
+      "url": "https://www.rzd-partner.ru/news/",
+      "name": "РЖД-Партнёр",
+      "tags": ["general", "regulation"],
+      "selector": "article.news-item",
+      "active": true,
+      "priority": "high"
+    },
+    {
+      "url": "https://www.gudok.ru/",
+      "name": "Гудок",
+      "tags": ["general", "network", "locomotives"],
+      "selector": "div.news-list article",
+      "active": true,
+      "priority": "high"
+    },
+    {
+      "url": "https://www.rbc.ru/tag/zheleznodorozhnyy-transport/",
+      "name": "РБК Транспорт",
+      "tags": ["general", "business"],
+      "selector": "article",
+      "active": true,
+      "priority": "medium"
+    },
+    {
+      "url": "https://portnews.ru/news/",
+      "name": "ПортНьюс",
+      "tags": ["ports", "stevedore", "shipping"],
+      "selector": "div.news-item",
+      "active": true,
+      "priority": "medium"
+    },
+    {
+      "url": "https://www.morvesti.ru/news/",
+      "name": "Морские вести России",
+      "tags": ["shipping", "ports"],
+      "selector": "div.news",
+      "active": true,
+      "priority": "medium"
+    },
+    {
+      "url": "https://www.railway-technology.com/news/",
+      "name": "Railway Technology",
+      "tags": ["engineering", "locomotives", "manufacturing"],
+      "selector": "article",
+      "active": true,
+      "priority": "low"
+    },
+    {
+      "url": "https://www.vagonnik.ru/news/",
+      "name": "Вагонник.ру",
+      "tags": ["repair", "wagons", "maintenance"],
+      "selector": "div.news-item",
+      "active": true,
+      "priority": "medium"
+    }
+  ]
+}

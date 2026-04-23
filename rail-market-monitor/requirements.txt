@@ -1,0 +1,16 @@
+# Core HTTP & scraping
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.2.2
+
+# Telegram client (for reading channels)
+telethon==1.36.0
+
+# Claude API
+anthropic==0.40.0
+
+# CLI formatting
+rich==13.9.4
+
+# Environment variables
+python-dotenv==1.0.1
